@@ -1,0 +1,16 @@
+cartopy
+cdsapi
+cmaps
+cmcrameri
+h5py
+matplotlib
+netCDF4
+numpy
+pandas
+pdfplumber
+Pillow
+python-docx
+reportlab
+scikit-learn
+scipy
+seaborn

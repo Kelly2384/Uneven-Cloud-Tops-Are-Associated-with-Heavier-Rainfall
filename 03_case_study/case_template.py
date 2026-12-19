@@ -146,7 +146,7 @@ fig = plt.figure(figsize=(12,12),dpi=300,constrained_layout=True)
 
 ax1 = fig.add_subplot(2, 2, 3, projection=proj)
 ax1.set_extent(extent)
-ax1.set_title('(c) TB$_{avg}$',loc='left')
+ax1.set_title('(c) TB$_{\mathrm{avg}}$',loc='left')
 ax1.set_xticks([71.3,71.8])#指定要显示的经纬度                      
 ax1.set_yticks([48.5,49])                  
 ax1.xaxis.set_major_formatter(LongitudeFormatter())#刻度格式转换为经纬度样式                       
@@ -270,7 +270,7 @@ cbar.set_ticklabels(ticklabels)
 #------------------------------------------------------------------------------
 ax4 = fig.add_subplot(2,2,4, projection=proj)
 ax4.set_extent(extent)
-ax4.set_title('(d) TB$_{SD}$',loc='left')
+ax4.set_title('(d) TB$_{\mathrm{sd}}$',loc='left')
 ax4.set_xticks([71.3,71.8])#指定要显示的经纬度                      
 ax4.set_yticks([48.5,49])                  
 ax4.xaxis.set_major_formatter(LongitudeFormatter())#刻度格式转换为经纬度样式                       
